@@ -1,0 +1,1139 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/eh5362",
+    "id": "eh5362",
+    "slide": 10,
+    "layoutId": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#111214",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans Lao"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1gvy90je",
+      "id": "1",
+      "name": "kicker",
+      "bbox": [
+        92,
+        72,
+        660,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Developer",
+      "textPreview": "Developer",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Developer"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Developer",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Developer",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "2",
+      "name": "slide-title",
+      "bbox": [
+        92,
+        118,
+        1260,
+        152
+      ],
+      "geometry": "rect",
+      "text": "AI ເພີ່ມຄວາມໄວ ແຕ່ເພີ່ມພາລະ Review",
+      "textPreview": "AI ເພີ່ມຄວາມໄວ ແຕ່ເພີ່ມພາລະ Review",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI ເພີ່ມຄວາມໄວ ແຕ່ເພີ່ມພາລະ Review"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI ເພີ່ມຄວາມໄວ ແຕ່ເພີ່ມພາລະ Review",
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI ເພີ່ມຄວາມໄວ ແຕ່ເພີ່ມພາລະ Review",
+              "fontSize": 58,
+              "typeface": "Noto Sans Lao",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "3",
+      "name": "slide-subtitle",
+      "bbox": [
+        92,
+        278,
+        1120,
+        78
+      ],
+      "geometry": "rect",
+      "text": "ບົດລາຍງານມອງທັງດ້ານບວກ ແລະດ້ານລົບຕໍ່ Programmer/Developer.",
+      "textPreview": "ບົດລາຍງານມອງທັງດ້ານບວກ ແລະດ້ານລົບຕໍ່ Programmer/Developer.",
+      "resolvedFontSize": 29,
+      "resolvedTextStyle": {
+        "fontSize": 29,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ບົດລາຍງານມອງທັງດ້ານບວກ ແລະດ້ານລົບຕໍ່ Programmer/Developer."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ບົດລາຍງານມອງທັງດ້ານບວກ ແລະດ້ານລົບຕໍ່ Programmer/Developer.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ບົດລາຍງານມອງທັງດ້ານບວກ ແລະດ້ານລົບຕໍ່ Programmer/Developer.",
+              "fontSize": 29,
+              "typeface": "Noto Sans Lao",
+              "color": "#DCE5E4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/87ed8bat",
+      "id": "4",
+      "name": "dev-good-bg",
+      "bbox": [
+        95,
+        400,
+        810,
+        405
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5FAF3",
+      "lineColor": "#F5FAF3",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xs72x4na",
+      "id": "5",
+      "name": "dev-risk-bg",
+      "bbox": [
+        1015,
+        400,
+        810,
+        405
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFF4F2",
+      "lineColor": "#FFF4F2",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q1orytsv",
+      "id": "6",
+      "name": "dev-good-title",
+      "bbox": [
+        135,
+        436,
+        320,
+        50
+      ],
+      "geometry": "rect",
+      "text": "ດ້ານບວກ",
+      "textPreview": "ດ້ານບວກ",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ດ້ານບວກ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ດ້ານບວກ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ດ້ານບວກ",
+              "fontSize": 36,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fmlkjm1c",
+      "id": "7",
+      "name": "dev-risk-title",
+      "bbox": [
+        1055,
+        436,
+        320,
+        50
+      ],
+      "geometry": "rect",
+      "text": "ດ້ານລົບ",
+      "textPreview": "ດ້ານລົບ",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ດ້ານລົບ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ດ້ານລົບ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ດ້ານລົບ",
+              "fontSize": 36,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "8",
+      "name": "dev-good-dot-1",
+      "bbox": [
+        142,
+        545,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "9",
+      "name": "dev-good-item-1",
+      "bbox": [
+        178,
+        535,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "ຂຽນ Boilerplate code ໄດ້ໄວ",
+      "textPreview": "ຂຽນ Boilerplate code ໄດ້ໄວ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຂຽນ Boilerplate code ໄດ້ໄວ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຂຽນ Boilerplate code ໄດ້ໄວ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຂຽນ Boilerplate code ໄດ້ໄວ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1w7mp0bi",
+      "id": "10",
+      "name": "dev-good-dot-2",
+      "bbox": [
+        142,
+        595,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8bat47y1",
+      "id": "11",
+      "name": "dev-good-item-2",
+      "bbox": [
+        178,
+        585,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Generate Unit tests ແລະ Refactor",
+      "textPreview": "Generate Unit tests ແລະ Refactor",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Generate Unit tests ແລະ Refactor"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Generate Unit tests ແລະ Refactor",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Generate Unit tests ແລະ Refactor",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/jqh0fepk",
+      "id": "12",
+      "name": "dev-good-dot-3",
+      "bbox": [
+        142,
+        645,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/q5o7qpg3",
+      "id": "13",
+      "name": "dev-good-item-3",
+      "bbox": [
+        178,
+        635,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Debug 24/7 ໂດຍບໍ່ຕ້ອງລໍ Senior",
+      "textPreview": "Debug 24/7 ໂດຍບໍ່ຕ້ອງລໍ Senior",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Debug 24/7 ໂດຍບໍ່ຕ້ອງລໍ Senior"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Debug 24/7 ໂດຍບໍ່ຕ້ອງລໍ Senior",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Debug 24/7 ໂດຍບໍ່ຕ້ອງລໍ Senior",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/18jqh0fe",
+      "id": "14",
+      "name": "dev-good-dot-4",
+      "bbox": [
+        142,
+        695,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8nqxs72x",
+      "id": "15",
+      "name": "dev-good-item-4",
+      "bbox": [
+        178,
+        685,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "ຮຽນ Framework/Library ໃໝ່ໄດ້ໄວ",
+      "textPreview": "ຮຽນ Framework/Library ໃໝ່ໄດ້ໄວ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຮຽນ Framework/Library ໃໝ່ໄດ້ໄວ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຮຽນ Framework/Library ໃໝ່ໄດ້ໄວ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຮຽນ Framework/Library ໃໝ່ໄດ້ໄວ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/j2t83itg",
+      "id": "16",
+      "name": "dev-good-dot-5",
+      "bbox": [
+        142,
+        745,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qh0fepkz",
+      "id": "17",
+      "name": "dev-good-item-5",
+      "bbox": [
+        178,
+        735,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Startup ນ້ອຍ Output ໄດ້ຫຼາຍຂຶ້ນ",
+      "textPreview": "Startup ນ້ອຍ Output ໄດ້ຫຼາຍຂຶ້ນ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Startup ນ້ອຍ Output ໄດ້ຫຼາຍຂຶ້ນ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Startup ນ້ອຍ Output ໄດ້ຫຼາຍຂຶ້ນ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Startup ນ້ອຍ Output ໄດ້ຫຼາຍຂຶ້ນ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/1cfa9w3m",
+      "id": "18",
+      "name": "dev-risk-dot-1",
+      "bbox": [
+        1062,
+        545,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/crmhk3q5",
+      "id": "19",
+      "name": "dev-risk-item-1",
+      "bbox": [
+        1098,
+        535,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Overrely ໂດຍບໍ່ເຂົ້າໃຈ Logic",
+      "textPreview": "Overrely ໂດຍບໍ່ເຂົ້າໃຈ Logic",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Overrely ໂດຍບໍ່ເຂົ້າໃຈ Logic"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Overrely ໂດຍບໍ່ເຂົ້າໃຈ Logic",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Overrely ໂດຍບໍ່ເຂົ້າໃຈ Logic",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "20",
+      "name": "dev-risk-dot-2",
+      "bbox": [
+        1062,
+        595,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "21",
+      "name": "dev-risk-item-2",
+      "bbox": [
+        1098,
+        585,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "AI code ອາດມີ Security vulnerabilities",
+      "textPreview": "AI code ອາດມີ Security vulnerabilities",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI code ອາດມີ Security vulnerabilities"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI code ອາດມີ Security vulnerabilities",
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI code ອາດມີ Security vulnerabilities",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "22",
+      "name": "dev-risk-dot-3",
+      "bbox": [
+        1062,
+        645,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "23",
+      "name": "dev-risk-item-3",
+      "bbox": [
+        1098,
+        635,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "IP/Copyright risk ຈາກ code ທີ່ Generate",
+      "textPreview": "IP/Copyright risk ຈາກ code ທີ່ Generate",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "IP/Copyright risk ຈາກ code ທີ່ Generate"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "IP/Copyright risk ຈາກ code ທີ່ Generate",
+          "runs": [
+            {
+              "index": 1,
+              "text": "IP/Copyright risk ຈາກ code ທີ່ Generate",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/orytsvu9",
+      "id": "24",
+      "name": "dev-risk-dot-4",
+      "bbox": [
+        1062,
+        695,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "25",
+      "name": "dev-risk-item-4",
+      "bbox": [
+        1098,
+        685,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Junior routine jobs ອາດຫຼຸດລົງ",
+      "textPreview": "Junior routine jobs ອາດຫຼຸດລົງ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Junior routine jobs ອາດຫຼຸດລົງ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Junior routine jobs ອາດຫຼຸດລົງ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Junior routine jobs ອາດຫຼຸດລົງ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/al87ed8b",
+      "id": "26",
+      "name": "dev-risk-dot-5",
+      "bbox": [
+        1062,
+        745,
+        18,
+        18
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z61032ls",
+      "id": "27",
+      "name": "dev-risk-item-5",
+      "bbox": [
+        1098,
+        735,
+        664,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Senior Dev ຕ້ອງ Review ຫຼາຍຂຶ້ນ",
+      "textPreview": "Senior Dev ຕ້ອງ Review ຫຼາຍຂຶ້ນ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Senior Dev ຕ້ອງ Review ຫຼາຍຂຶ້ນ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Senior Dev ຕ້ອງ Review ຫຼາຍຂຶ້ນ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Senior Dev ຕ້ອງ Review ຫຼາຍຂຶ້ນ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "28",
+      "name": "dev-landing",
+      "bbox": [
+        190,
+        860,
+        1540,
+        58
+      ],
+      "geometry": "rect",
+      "text": "ຂໍ້ສະຫຼຸບ: Developer ທີ່ຢູ່ລອດຄືຜູ້ທີ່ໃຊ້ AI ເປັນ Partner ແລະກວດທານຜົນລັບດ້ວຍ Critical Thinking.",
+      "textPreview": "ຂໍ້ສະຫຼຸບ: Developer ທີ່ຢູ່ລອດຄືຜູ້ທີ່ໃຊ້ AI ເປັນ Partner ແລະກວດທານຜົນລັບດ້ວຍ Critical Thinking.",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຂໍ້ສະຫຼຸບ: Developer ທີ່ຢູ່ລອດຄືຜູ້ທີ່ໃຊ້ AI ເປັນ Partner ແລະກວດທານຜົນລັບດ້ວຍ Critical Thinking."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຂໍ້ສະຫຼຸບ: Developer ທີ່ຢູ່ລອດຄືຜູ້ທີ່ໃຊ້ AI ເປັນ Partner ແລະກວດທານຜົນລັບດ້ວຍ Critical Thinking.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຂໍ້ສະຫຼຸບ: Developer ທີ່ຢູ່ລອດຄືຜູ້ທີ່ໃຊ້ AI ເປັນ Partner ແລະກວດທານຜົນລັບດ້ວຍ Critical Thinking.",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#B7F35A",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "29",
+      "name": "footer-source",
+      "bbox": [
+        92,
+        1010,
+        1180,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+      "textPreview": "ທີ່ມາ: ບົດລາຍງານ.docx",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ທີ່ມາ: ບົດລາຍງານ.docx"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+              "fontSize": 18,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7mp0bi9s",
+      "id": "30",
+      "name": "slide-no-10",
+      "bbox": [
+        1785,
+        998,
+        70,
+        40
+      ],
+      "geometry": "rect",
+      "text": "10",
+      "textPreview": "10",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "10"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "10",
+          "runs": [
+            {
+              "index": 1,
+              "text": "10",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

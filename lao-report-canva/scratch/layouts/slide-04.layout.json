@@ -1,0 +1,1281 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/849b0c",
+    "id": "849b0c",
+    "slide": 4,
+    "layoutId": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans Lao"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cbulwval",
+      "id": "1",
+      "name": "kicker",
+      "bbox": [
+        92,
+        72,
+        660,
+        38
+      ],
+      "geometry": "rect",
+      "text": "ການນໍາໃຊ້",
+      "textPreview": "ການນໍາໃຊ້",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ການນໍາໃຊ້"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ການນໍາໃຊ້",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ການນໍາໃຊ້",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "2",
+      "name": "slide-title",
+      "bbox": [
+        92,
+        118,
+        1260,
+        152
+      ],
+      "geometry": "rect",
+      "text": "ເຂົ້າໃຊ້ Grok ໄດ້ຈາກຫຼາຍຊ່ອງທາງ",
+      "textPreview": "ເຂົ້າໃຊ້ Grok ໄດ້ຈາກຫຼາຍຊ່ອງທາງ",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ເຂົ້າໃຊ້ Grok ໄດ້ຈາກຫຼາຍຊ່ອງທາງ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ເຂົ້າໃຊ້ Grok ໄດ້ຈາກຫຼາຍຊ່ອງທາງ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ເຂົ້າໃຊ້ Grok ໄດ້ຈາກຫຼາຍຊ່ອງທາງ",
+              "fontSize": 58,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "3",
+      "name": "slide-subtitle",
+      "bbox": [
+        92,
+        278,
+        1120,
+        78
+      ],
+      "geometry": "rect",
+      "text": "ເອກະສານລະບຸທັງການໃຊ້ຜ່ານ X, ເວັບ, API ແລະ Mobile app.",
+      "textPreview": "ເອກະສານລະບຸທັງການໃຊ້ຜ່ານ X, ເວັບ, API ແລະ Mobile app.",
+      "resolvedFontSize": 29,
+      "resolvedTextStyle": {
+        "fontSize": 29,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ເອກະສານລະບຸທັງການໃຊ້ຜ່ານ X, ເວັບ, API ແລະ Mobile app."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ເອກະສານລະບຸທັງການໃຊ້ຜ່ານ X, ເວັບ, API ແລະ Mobile app.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ເອກະສານລະບຸທັງການໃຊ້ຜ່ານ X, ເວັບ, API ແລະ Mobile app.",
+              "fontSize": 29,
+              "typeface": "Noto Sans Lao",
+              "color": "#4C535A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kb6xkf6",
+      "id": "4",
+      "name": "channel-top-1",
+      "bbox": [
+        100,
+        430,
+        360,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/czed8v6p",
+      "id": "5",
+      "name": "channel-title-1",
+      "bbox": [
+        100,
+        490,
+        360,
+        56
+      ],
+      "geometry": "rect",
+      "text": "X",
+      "textPreview": "X",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "fontSize": 40,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "X"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "X",
+          "runs": [
+            {
+              "index": 1,
+              "text": "X",
+              "fontSize": 40,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "6",
+      "name": "channel-body-1",
+      "bbox": [
+        120,
+        570,
+        320,
+        110
+      ],
+      "geometry": "rect",
+      "text": "sidebar ໃນ app X\nສໍາລັບ Premium/Premium+",
+      "textPreview": "sidebar ໃນ app X | ສໍາລັບ Premium/Premium+",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "fontSize": 25,
+        "typeface": "Noto Sans Lao",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "sidebar ໃນ app X"
+          },
+          {
+            "index": 2,
+            "text": "ສໍາລັບ Premium/Premium+"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "sidebar ໃນ app X",
+          "runs": [
+            {
+              "index": 1,
+              "text": "sidebar ໃນ app X",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "ສໍາລັບ Premium/Premium+",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ສໍາລັບ Premium/Premium+",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "7",
+      "name": "channel-top-2",
+      "bbox": [
+        545,
+        430,
+        360,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#1598FF",
+      "lineColor": "#1598FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/58z25kb6",
+      "id": "8",
+      "name": "channel-title-2",
+      "bbox": [
+        545,
+        490,
+        360,
+        56
+      ],
+      "geometry": "rect",
+      "text": "Grok.com",
+      "textPreview": "Grok.com",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "fontSize": 40,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Grok.com"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Grok.com",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Grok.com",
+              "fontSize": 40,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gn29gr2p",
+      "id": "9",
+      "name": "channel-body-2",
+      "bbox": [
+        565,
+        570,
+        320,
+        110
+      ],
+      "geometry": "rect",
+      "text": "ເວັບ standalone\nສໍາລັບຜູ້ໃຊ້ທົ່ວໄປ",
+      "textPreview": "ເວັບ standalone | ສໍາລັບຜູ້ໃຊ້ທົ່ວໄປ",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "fontSize": 25,
+        "typeface": "Noto Sans Lao",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ເວັບ standalone"
+          },
+          {
+            "index": 2,
+            "text": "ສໍາລັບຜູ້ໃຊ້ທົ່ວໄປ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ເວັບ standalone",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ເວັບ standalone",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "ສໍາລັບຜູ້ໃຊ້ທົ່ວໄປ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ສໍາລັບຜູ້ໃຊ້ທົ່ວໄປ",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/u54zidon",
+      "id": "10",
+      "name": "channel-top-3",
+      "bbox": [
+        990,
+        430,
+        360,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nqxs72x4",
+      "id": "11",
+      "name": "channel-title-3",
+      "bbox": [
+        990,
+        490,
+        360,
+        56
+      ],
+      "geometry": "rect",
+      "text": "xAI API",
+      "textPreview": "xAI API",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "fontSize": 40,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "xAI API"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "xAI API",
+          "runs": [
+            {
+              "index": 1,
+              "text": "xAI API",
+              "fontSize": 40,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/cbulwval",
+      "id": "12",
+      "name": "channel-body-3",
+      "bbox": [
+        1010,
+        570,
+        320,
+        110
+      ],
+      "geometry": "rect",
+      "text": "Developer ຝັງ Grok\nໃນ App ຫຼື Service",
+      "textPreview": "Developer ຝັງ Grok | ໃນ App ຫຼື Service",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "fontSize": 25,
+        "typeface": "Noto Sans Lao",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Developer ຝັງ Grok"
+          },
+          {
+            "index": 2,
+            "text": "ໃນ App ຫຼື Service"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Developer ຝັງ Grok",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Developer ຝັງ Grok",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "ໃນ App ຫຼື Service",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ໃນ App ຫຼື Service",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5sneloj2",
+      "id": "13",
+      "name": "channel-top-4",
+      "bbox": [
+        1435,
+        430,
+        360,
+        26
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFC247",
+      "lineColor": "#FFC247",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ytsvu9kn",
+      "id": "14",
+      "name": "channel-title-4",
+      "bbox": [
+        1435,
+        490,
+        360,
+        56
+      ],
+      "geometry": "rect",
+      "text": "Mobile",
+      "textPreview": "Mobile",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "fontSize": 40,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Mobile"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Mobile",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Mobile",
+              "fontSize": 40,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/neloj2t8",
+      "id": "15",
+      "name": "channel-body-4",
+      "bbox": [
+        1455,
+        570,
+        320,
+        110
+      ],
+      "geometry": "rect",
+      "text": "iOS / Android app\nດາວໂຫຼດໃຊ້ໂດຍກົງ",
+      "textPreview": "iOS / Android app | ດາວໂຫຼດໃຊ້ໂດຍກົງ",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "fontSize": 25,
+        "typeface": "Noto Sans Lao",
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "iOS / Android app"
+          },
+          {
+            "index": 2,
+            "text": "ດາວໂຫຼດໃຊ້ໂດຍກົງ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "iOS / Android app",
+          "runs": [
+            {
+              "index": 1,
+              "text": "iOS / Android app",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "ດາວໂຫຼດໃຊ້ໂດຍກົງ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ດາວໂຫຼດໃຊ້ໂດຍກົງ",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#42484F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/czed8v6p",
+      "id": "16",
+      "name": "usecase-lead",
+      "bbox": [
+        100,
+        775,
+        180,
+        40
+      ],
+      "geometry": "rect",
+      "text": "ໃຊ້ເພື່ອ:",
+      "textPreview": "ໃຊ້ເພື່ອ:",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ໃຊ້ເພື່ອ:"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ໃຊ້ເພື່ອ:",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ໃຊ້ເພື່ອ:",
+              "fontSize": 28,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5kb6xkf6",
+      "id": "17",
+      "name": "use-chip-1-bg",
+      "bbox": [
+        285,
+        760,
+        365,
+        60
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yhgn29gr",
+      "id": "18",
+      "name": "use-chip-1",
+      "bbox": [
+        309,
+        770,
+        317,
+        44
+      ],
+      "geometry": "rect",
+      "text": "ຂ່າວດ່ວນ",
+      "textPreview": "ຂ່າວດ່ວນ",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຂ່າວດ່ວນ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຂ່າວດ່ວນ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຂ່າວດ່ວນ",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/n29gr2p8",
+      "id": "19",
+      "name": "use-chip-2-bg",
+      "bbox": [
+        725,
+        760,
+        365,
+        60
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#1598FF",
+      "lineColor": "#1598FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fyxobm58",
+      "id": "20",
+      "name": "use-chip-2",
+      "bbox": [
+        749,
+        770,
+        317,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Q&A",
+      "textPreview": "Q&A",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Q&A"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Q&A",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Q&A",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qd4vmtwr",
+      "id": "21",
+      "name": "use-chip-3-bg",
+      "bbox": [
+        1165,
+        760,
+        365,
+        60
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x4nap4r6",
+      "id": "22",
+      "name": "use-chip-3",
+      "bbox": [
+        1189,
+        770,
+        317,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Code / Debug",
+      "textPreview": "Code / Debug",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Code / Debug"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Code / Debug",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Code / Debug",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8jqh0fep",
+      "id": "23",
+      "name": "use-chip-4-bg",
+      "bbox": [
+        285,
+        844,
+        365,
+        60
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#FFC247",
+      "lineColor": "#FFC247",
+      "lineWidth": 0
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fa9w3m94",
+      "id": "24",
+      "name": "use-chip-4",
+      "bbox": [
+        309,
+        854,
+        317,
+        44
+      ],
+      "geometry": "rect",
+      "text": "Image Gen",
+      "textPreview": "Image Gen",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Image Gen"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Image Gen",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Image Gen",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qpg3ex0n",
+      "id": "25",
+      "name": "use-chip-5-bg",
+      "bbox": [
+        725,
+        844,
+        365,
+        60
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#35D0BA",
+      "lineColor": "#35D0BA",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xczed8v6",
+      "id": "26",
+      "name": "use-chip-5",
+      "bbox": [
+        749,
+        854,
+        317,
+        44
+      ],
+      "geometry": "rect",
+      "text": "PDF / Document",
+      "textPreview": "PDF / Document",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "PDF / Document"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "PDF / Document",
+          "runs": [
+            {
+              "index": 1,
+              "text": "PDF / Document",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/8v6psfil",
+      "id": "27",
+      "name": "use-chip-6-bg",
+      "bbox": [
+        1165,
+        844,
+        365,
+        60
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#A78BFA",
+      "lineColor": "#A78BFA",
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/je9cvixc",
+      "id": "28",
+      "name": "use-chip-6",
+      "bbox": [
+        1189,
+        854,
+        317,
+        44
+      ],
+      "geometry": "rect",
+      "text": "DeepSearch",
+      "textPreview": "DeepSearch",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "DeepSearch"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "DeepSearch",
+          "runs": [
+            {
+              "index": 1,
+              "text": "DeepSearch",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qtcj6tov",
+      "id": "29",
+      "name": "footer-source",
+      "bbox": [
+        92,
+        1010,
+        1180,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+      "textPreview": "ທີ່ມາ: ບົດລາຍງານ.docx",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ທີ່ມາ: ບົດລາຍງານ.docx"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+              "fontSize": 18,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kb6xkf6d",
+      "id": "30",
+      "name": "slide-no-4",
+      "bbox": [
+        1785,
+        998,
+        70,
+        40
+      ],
+      "geometry": "rect",
+      "text": "04",
+      "textPreview": "04",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "04"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "04",
+          "runs": [
+            {
+              "index": 1,
+              "text": "04",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

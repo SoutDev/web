@@ -1,0 +1,1098 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/tn2vod",
+    "id": "tn2vod",
+    "slide": 11,
+    "layoutId": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#FFFFFF",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans Lao"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9cvixcze",
+      "id": "1",
+      "name": "kicker",
+      "bbox": [
+        92,
+        72,
+        660,
+        38
+      ],
+      "geometry": "rect",
+      "text": "ທັກສະ",
+      "textPreview": "ທັກສະ",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ທັກສະ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ທັກສະ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ທັກສະ",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ylc7u54z",
+      "id": "2",
+      "name": "slide-title",
+      "bbox": [
+        92,
+        118,
+        1260,
+        152
+      ],
+      "geometry": "rect",
+      "text": "Developer ຄວນ Level Up ອະໄຫຼ່ໃດ?",
+      "textPreview": "Developer ຄວນ Level Up ອະໄຫຼ່ໃດ?",
+      "resolvedFontSize": 58,
+      "resolvedTextStyle": {
+        "fontSize": 58,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Developer ຄວນ Level Up ອະໄຫຼ່ໃດ?"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Developer ຄວນ Level Up ອະໄຫຼ່ໃດ?",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Developer ຄວນ Level Up ອະໄຫຼ່ໃດ?",
+              "fontSize": 58,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r65wjudg",
+      "id": "3",
+      "name": "slide-subtitle",
+      "bbox": [
+        92,
+        278,
+        1120,
+        78
+      ],
+      "geometry": "rect",
+      "text": "ເມື່ອ AI ທໍາ routine tasks ໄດ້, ມູນຄ່າຈະຢູ່ທີ່ທັກສະທີ່ AI ຍັງຂາດ Context.",
+      "textPreview": "ເມື່ອ AI ທໍາ routine tasks ໄດ້, ມູນຄ່າຈະຢູ່ທີ່ທັກສະທີ່ AI ຍັງຂາດ Context.",
+      "resolvedFontSize": 29,
+      "resolvedTextStyle": {
+        "fontSize": 29,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ເມື່ອ AI ທໍາ routine tasks ໄດ້, ມູນຄ່າຈະຢູ່ທີ່ທັກສະທີ່ AI ຍັງຂາດ Context."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ເມື່ອ AI ທໍາ routine tasks ໄດ້, ມູນຄ່າຈະຢູ່ທີ່ທັກສະທີ່ AI ຍັງຂາດ Context.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ເມື່ອ AI ທໍາ routine tasks ໄດ້, ມູນຄ່າຈະຢູ່ທີ່ທັກສະທີ່ AI ຍັງຂາດ Context.",
+              "fontSize": 29,
+              "typeface": "Noto Sans Lao",
+              "color": "#4C535A"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "4",
+      "name": "skill-bg-1",
+      "bbox": [
+        135,
+        430,
+        480,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF5",
+      "lineColor": "#E0E6E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "5",
+      "name": "skill-tab-1",
+      "bbox": [
+        135,
+        430,
+        480,
+        18
+      ],
+      "geometry": "rect",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yxobm58z",
+      "id": "6",
+      "name": "skill-head-1",
+      "bbox": [
+        167,
+        472,
+        420,
+        38
+      ],
+      "geometry": "rect",
+      "text": "System Design",
+      "textPreview": "System Design",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "System Design"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "System Design",
+          "runs": [
+            {
+              "index": 1,
+              "text": "System Design",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/nih4byhg",
+      "id": "7",
+      "name": "skill-body-1",
+      "bbox": [
+        167,
+        518,
+        420,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ອອກແບບ Architecture ລະດັບສູງ",
+      "textPreview": "ອອກແບບ Architecture ລະດັບສູງ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ອອກແບບ Architecture ລະດັບສູງ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ອອກແບບ Architecture ລະດັບສູງ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ອອກແບບ Architecture ລະດັບສູງ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#454B52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "8",
+      "name": "skill-bg-2",
+      "bbox": [
+        700,
+        430,
+        480,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5F7F7",
+      "lineColor": "#E0E6E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "9",
+      "name": "skill-tab-2",
+      "bbox": [
+        700,
+        430,
+        480,
+        18
+      ],
+      "geometry": "rect",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8v6psfi",
+      "id": "10",
+      "name": "skill-head-2",
+      "bbox": [
+        732,
+        472,
+        420,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Security",
+      "textPreview": "Security",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Security"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Security",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Security",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/onyd0z61",
+      "id": "11",
+      "name": "skill-body-2",
+      "bbox": [
+        732,
+        518,
+        420,
+        42
+      ],
+      "geometry": "rect",
+      "text": "Audit AI code ແລະ OWASP Top 10",
+      "textPreview": "Audit AI code ແລະ OWASP Top 10",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Audit AI code ແລະ OWASP Top 10"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Audit AI code ແລະ OWASP Top 10",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Audit AI code ແລະ OWASP Top 10",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#454B52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z25kb6xk",
+      "id": "12",
+      "name": "skill-bg-3",
+      "bbox": [
+        1265,
+        430,
+        480,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF5",
+      "lineColor": "#E0E6E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hcrmhk3",
+      "id": "13",
+      "name": "skill-tab-3",
+      "bbox": [
+        1265,
+        430,
+        480,
+        18
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFC247",
+      "lineColor": "#FFC247",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dg7adsji",
+      "id": "14",
+      "name": "skill-head-3",
+      "bbox": [
+        1297,
+        472,
+        420,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Domain Knowledge",
+      "textPreview": "Domain Knowledge",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Domain Knowledge"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Domain Knowledge",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Domain Knowledge",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ovahoza1",
+      "id": "15",
+      "name": "skill-body-3",
+      "bbox": [
+        1297,
+        518,
+        420,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ເຂົ້າໃຈ Business context ລຶກ",
+      "textPreview": "ເຂົ້າໃຈ Business context ລຶກ",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ເຂົ້າໃຈ Business context ລຶກ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ເຂົ້າໃຈ Business context ລຶກ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ເຂົ້າໃຈ Business context ລຶກ",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#454B52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vahoza1g",
+      "id": "16",
+      "name": "skill-bg-4",
+      "bbox": [
+        135,
+        645,
+        480,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5F7F7",
+      "lineColor": "#E0E6E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6tovahoz",
+      "id": "17",
+      "name": "skill-tab-4",
+      "bbox": [
+        135,
+        645,
+        480,
+        18
+      ],
+      "geometry": "rect",
+      "fillColor": "#1598FF",
+      "lineColor": "#1598FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dsji5sne",
+      "id": "18",
+      "name": "skill-head-4",
+      "bbox": [
+        167,
+        687,
+        420,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Communication",
+      "textPreview": "Communication",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Communication"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Communication",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Communication",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/o7qpg3ex",
+      "id": "19",
+      "name": "skill-body-4",
+      "bbox": [
+        167,
+        733,
+        420,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ສື່ສານ Requirements ແລະ Prompting",
+      "textPreview": "ສື່ສານ Requirements ແລະ Prompting",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ສື່ສານ Requirements ແລະ Prompting"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ສື່ສານ Requirements ແລະ Prompting",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ສື່ສານ Requirements ແລະ Prompting",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#454B52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "20",
+      "name": "skill-bg-5",
+      "bbox": [
+        700,
+        645,
+        480,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF5",
+      "lineColor": "#E0E6E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "21",
+      "name": "skill-tab-5",
+      "bbox": [
+        700,
+        645,
+        480,
+        18
+      ],
+      "geometry": "rect",
+      "fillColor": "#35D0BA",
+      "lineColor": "#35D0BA",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "22",
+      "name": "skill-head-5",
+      "bbox": [
+        732,
+        687,
+        420,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Critical Thinking",
+      "textPreview": "Critical Thinking",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Critical Thinking"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Critical Thinking",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Critical Thinking",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "23",
+      "name": "skill-body-5",
+      "bbox": [
+        732,
+        733,
+        420,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ກວດວ່າ Output correct/efficient",
+      "textPreview": "ກວດວ່າ Output correct/efficient",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ກວດວ່າ Output correct/efficient"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ກວດວ່າ Output correct/efficient",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ກວດວ່າ Output correct/efficient",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#454B52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "24",
+      "name": "skill-bg-6",
+      "bbox": [
+        1265,
+        645,
+        480,
+        150
+      ],
+      "geometry": "rect",
+      "fillColor": "#F5F7F7",
+      "lineColor": "#E0E6E8",
+      "lineWidth": 1
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "25",
+      "name": "skill-tab-6",
+      "bbox": [
+        1265,
+        645,
+        480,
+        18
+      ],
+      "geometry": "rect",
+      "fillColor": "#A78BFA",
+      "lineColor": "#A78BFA",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "26",
+      "name": "skill-head-6",
+      "bbox": [
+        1297,
+        687,
+        420,
+        38
+      ],
+      "geometry": "rect",
+      "text": "Ethics / Compliance",
+      "textPreview": "Ethics / Compliance",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Ethics / Compliance"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Ethics / Compliance",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Ethics / Compliance",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "27",
+      "name": "skill-body-6",
+      "bbox": [
+        1297,
+        733,
+        420,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ຮູ້ Data privacy ແລະ AI ethics",
+      "textPreview": "ຮູ້ Data privacy ແລະ AI ethics",
+      "resolvedFontSize": 23,
+      "resolvedTextStyle": {
+        "fontSize": 23,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຮູ້ Data privacy ແລະ AI ethics"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຮູ້ Data privacy ແລະ AI ethics",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຮູ້ Data privacy ແລະ AI ethics",
+              "fontSize": 23,
+              "typeface": "Noto Sans Lao",
+              "color": "#454B52"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kzupwb2h",
+      "id": "28",
+      "name": "footer-source",
+      "bbox": [
+        92,
+        1010,
+        1180,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+      "textPreview": "ທີ່ມາ: ບົດລາຍງານ.docx",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ທີ່ມາ: ບົດລາຍງານ.docx"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ທີ່ມາ: ບົດລາຍງານ.docx",
+              "fontSize": 18,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9knih4by",
+      "id": "29",
+      "name": "slide-no-11",
+      "bbox": [
+        1785,
+        998,
+        70,
+        40
+      ],
+      "geometry": "rect",
+      "text": "11",
+      "textPreview": "11",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "11"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "11",
+          "runs": [
+            {
+              "index": 1,
+              "text": "11",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

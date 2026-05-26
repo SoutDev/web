@@ -1,0 +1,815 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/vwdq4e",
+    "id": "vwdq4e",
+    "slide": 12,
+    "layoutId": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#F7F4EB",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans Lao"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7y1kre1w",
+      "id": "1",
+      "name": "close-signal",
+      "bbox": [
+        0,
+        0,
+        1920,
+        220
+      ],
+      "geometry": "rect",
+      "fillColor": "#111214",
+      "lineColor": "#111214",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjudg7ad",
+      "id": "2",
+      "name": "close-kicker",
+      "bbox": [
+        92,
+        80,
+        420,
+        40
+      ],
+      "geometry": "rect",
+      "text": "ບົດສະຫຼຸບ",
+      "textPreview": "ບົດສະຫຼຸບ",
+      "resolvedFontSize": 28,
+      "resolvedTextStyle": {
+        "fontSize": 28,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ບົດສະຫຼຸບ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ບົດສະຫຼຸບ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ບົດສະຫຼຸບ",
+              "fontSize": 28,
+              "typeface": "Noto Sans Lao",
+              "color": "#B7F35A",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p4r65wju",
+      "id": "3",
+      "name": "close-title",
+      "bbox": [
+        92,
+        136,
+        1500,
+        70
+      ],
+      "geometry": "rect",
+      "text": "Grok AI ແຂງໃນຂໍ້ມູນສົດ; ຜູ້ໃຊ້ຕ້ອງແຂງໃນການກວດທານ",
+      "textPreview": "Grok AI ແຂງໃນຂໍ້ມູນສົດ; ຜູ້ໃຊ້ຕ້ອງແຂງໃນການກວດທານ",
+      "resolvedFontSize": 42,
+      "resolvedTextStyle": {
+        "fontSize": 42,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Grok AI ແຂງໃນຂໍ້ມູນສົດ; ຜູ້ໃຊ້ຕ້ອງແຂງໃນການກວດທານ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Grok AI ແຂງໃນຂໍ້ມູນສົດ; ຜູ້ໃຊ້ຕ້ອງແຂງໃນການກວດທານ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Grok AI ແຂງໃນຂໍ້ມູນສົດ; ຜູ້ໃຊ້ຕ້ອງແຂງໃນການກວດທານ",
+              "fontSize": 42,
+              "typeface": "Noto Sans Lao",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5sneloj",
+      "id": "4",
+      "name": "take-num-1",
+      "bbox": [
+        122,
+        330,
+        110,
+        62
+      ],
+      "geometry": "rect",
+      "text": "01",
+      "textPreview": "01",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "01"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "01",
+          "runs": [
+            {
+              "index": 1,
+              "text": "01",
+              "fontSize": 52,
+              "typeface": "Noto Sans Lao",
+              "color": "#1598FF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7qpg3ex0",
+      "id": "5",
+      "name": "take-head-1",
+      "bbox": [
+        280,
+        334,
+        340,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ຈຸດເດັ່ນ",
+      "textPreview": "ຈຸດເດັ່ນ",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຈຸດເດັ່ນ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຈຸດເດັ່ນ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຈຸດເດັ່ນ",
+              "fontSize": 34,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0bi9s36h",
+      "id": "6",
+      "name": "take-body-1",
+      "bbox": [
+        650,
+        330,
+        1020,
+        78
+      ],
+      "geometry": "rect",
+      "text": "ເໝາະກັບການຕິດຕາມຂ່າວ, Social trend ແລະ Real-Time signal ຈາກ X.",
+      "textPreview": "ເໝາະກັບການຕິດຕາມຂ່າວ, Social trend ແລະ Real-Time signal ຈາກ X.",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "fontSize": 27,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ເໝາະກັບການຕິດຕາມຂ່າວ, Social trend ແລະ Real-Time signal ຈາກ X."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ເໝາະກັບການຕິດຕາມຂ່າວ, Social trend ແລະ Real-Time signal ຈາກ X.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ເໝາະກັບການຕິດຕາມຂ່າວ, Social trend ແລະ Real-Time signal ຈາກ X.",
+              "fontSize": 27,
+              "typeface": "Noto Sans Lao",
+              "color": "#43494F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pwb2hwfy",
+      "id": "7",
+      "name": "take-rule-1",
+      "bbox": [
+        280,
+        440,
+        1390,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#D8DEE4",
+      "lineColor": "#D8DEE4",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/itgfmlkj",
+      "id": "8",
+      "name": "take-num-2",
+      "bbox": [
+        122,
+        515,
+        110,
+        62
+      ],
+      "geometry": "rect",
+      "text": "02",
+      "textPreview": "02",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "02"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "02",
+          "runs": [
+            {
+              "index": 1,
+              "text": "02",
+              "fontSize": 52,
+              "typeface": "Noto Sans Lao",
+              "color": "#FF6558",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7ed8bat4",
+      "id": "9",
+      "name": "take-head-2",
+      "bbox": [
+        280,
+        519,
+        340,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ວິທີໃຊ້ທີ່ປອດໄພ",
+      "textPreview": "ວິທີໃຊ້ທີ່ປອດໄພ",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ວິທີໃຊ້ທີ່ປອດໄພ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ວິທີໃຊ້ທີ່ປອດໄພ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ວິທີໃຊ້ທີ່ປອດໄພ",
+              "fontSize": 34,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/r2p8nqxs",
+      "id": "10",
+      "name": "take-body-2",
+      "bbox": [
+        650,
+        515,
+        1020,
+        78
+      ],
+      "geometry": "rect",
+      "text": "ຕ້ອງ Fact-check, ບໍ່ໃສ່ Sensitive data ແລະບໍ່ໃຊ້ແທນຜູ້ຊ່ຽວຊານ.",
+      "textPreview": "ຕ້ອງ Fact-check, ບໍ່ໃສ່ Sensitive data ແລະບໍ່ໃຊ້ແທນຜູ້ຊ່ຽວຊານ.",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "fontSize": 27,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຕ້ອງ Fact-check, ບໍ່ໃສ່ Sensitive data ແລະບໍ່ໃຊ້ແທນຜູ້ຊ່ຽວຊານ."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຕ້ອງ Fact-check, ບໍ່ໃສ່ Sensitive data ແລະບໍ່ໃຊ້ແທນຜູ້ຊ່ຽວຊານ.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຕ້ອງ Fact-check, ບໍ່ໃສ່ Sensitive data ແລະບໍ່ໃຊ້ແທນຜູ້ຊ່ຽວຊານ.",
+              "fontSize": 27,
+              "typeface": "Noto Sans Lao",
+              "color": "#43494F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2hwfyxob",
+      "id": "11",
+      "name": "take-rule-2",
+      "bbox": [
+        280,
+        625,
+        1390,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#D8DEE4",
+      "lineColor": "#D8DEE4",
+      "lineWidth": 0
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/94fu18jq",
+      "id": "12",
+      "name": "take-num-3",
+      "bbox": [
+        122,
+        700,
+        110,
+        62
+      ],
+      "geometry": "rect",
+      "text": "03",
+      "textPreview": "03",
+      "resolvedFontSize": 52,
+      "resolvedTextStyle": {
+        "fontSize": 52,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "03"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "03",
+          "runs": [
+            {
+              "index": 1,
+              "text": "03",
+              "fontSize": 52,
+              "typeface": "Noto Sans Lao",
+              "color": "#B7F35A",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kjm1cfa9",
+      "id": "13",
+      "name": "take-head-3",
+      "bbox": [
+        280,
+        704,
+        340,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ສໍາລັບ Developer",
+      "textPreview": "ສໍາລັບ Developer",
+      "resolvedFontSize": 34,
+      "resolvedTextStyle": {
+        "fontSize": 34,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ສໍາລັບ Developer"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ສໍາລັບ Developer",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ສໍາລັບ Developer",
+              "fontSize": 34,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ra5gbq1o",
+      "id": "14",
+      "name": "take-body-3",
+      "bbox": [
+        650,
+        700,
+        1020,
+        78
+      ],
+      "geometry": "rect",
+      "text": "AI ບໍ່ແມ່ນ Threat ໂດຍຕົງ; ມັນເປັນ Partner ທີ່ຕ້ອງມີ Critical Thinking ຄູ່ກັນ.",
+      "textPreview": "AI ບໍ່ແມ່ນ Threat ໂດຍຕົງ; ມັນເປັນ Partner ທີ່ຕ້ອງມີ Critical Thinking ຄູ່ກັນ.",
+      "resolvedFontSize": 27,
+      "resolvedTextStyle": {
+        "fontSize": 27,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "AI ບໍ່ແມ່ນ Threat ໂດຍຕົງ; ມັນເປັນ Partner ທີ່ຕ້ອງມີ Critical Thinking ຄູ່ກັນ."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "AI ບໍ່ແມ່ນ Threat ໂດຍຕົງ; ມັນເປັນ Partner ທີ່ຕ້ອງມີ Critical Thinking ຄູ່ກັນ.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "AI ບໍ່ແມ່ນ Threat ໂດຍຕົງ; ມັນເປັນ Partner ທີ່ຕ້ອງມີ Critical Thinking ຄູ່ກັນ.",
+              "fontSize": 27,
+              "typeface": "Noto Sans Lao",
+              "color": "#43494F"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2p8nqxs7",
+      "id": "15",
+      "name": "take-rule-3",
+      "bbox": [
+        280,
+        810,
+        1390,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#D8DEE4",
+      "lineColor": "#D8DEE4",
+      "lineWidth": 0
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9gr2p8nq",
+      "id": "16",
+      "name": "close-final",
+      "bbox": [
+        210,
+        912,
+        1500,
+        60
+      ],
+      "geometry": "rect",
+      "text": "ຄໍາຖາມທ້າຍ: ຈະໃຊ້ AI ຢ່າງໃດໃຫ້ Effective ທີ່ສຸດ?",
+      "textPreview": "ຄໍາຖາມທ້າຍ: ຈະໃຊ້ AI ຢ່າງໃດໃຫ້ Effective ທີ່ສຸດ?",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຄໍາຖາມທ້າຍ: ຈະໃຊ້ AI ຢ່າງໃດໃຫ້ Effective ທີ່ສຸດ?"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຄໍາຖາມທ້າຍ: ຈະໃຊ້ AI ຢ່າງໃດໃຫ້ Effective ທີ່ສຸດ?",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຄໍາຖາມທ້າຍ: ຈະໃຊ້ AI ຢ່າງໃດໃຫ້ Effective ທີ່ສຸດ?",
+              "fontSize": 36,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gvy90je9",
+      "id": "17",
+      "name": "footer-source",
+      "bbox": [
+        92,
+        1010,
+        1180,
+        32
+      ],
+      "geometry": "rect",
+      "text": "ທີ່ມາ: ບົດລາຍງານ.docx; References ຕາມເອກະສານຕົ້ນສະບັບ",
+      "textPreview": "ທີ່ມາ: ບົດລາຍງານ.docx; References ຕາມເອກະສານຕົ້ນສະບັບ",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ທີ່ມາ: ບົດລາຍງານ.docx; References ຕາມເອກະສານຕົ້ນສະບັບ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ທີ່ມາ: ບົດລາຍງານ.docx; References ຕາມເອກະສານຕົ້ນສະບັບ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ທີ່ມາ: ບົດລາຍງານ.docx; References ຕາມເອກະສານຕົ້ນສະບັບ",
+              "fontSize": 18,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/re1w7mp0",
+      "id": "18",
+      "name": "slide-no-12",
+      "bbox": [
+        1785,
+        998,
+        70,
+        40
+      ],
+      "geometry": "rect",
+      "text": "12",
+      "textPreview": "12",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "12"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "12",
+          "runs": [
+            {
+              "index": 1,
+              "text": "12",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}

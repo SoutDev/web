@@ -1,0 +1,464 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/6f3tdl",
+    "id": "6f3tdl",
+    "slide": 1,
+    "layoutId": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#111214",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Noto Sans Lao"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "09ce8912-4f7b-4d8d-8e0b-dd29c3fea467",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "6be90fd1-a506-4c81-9915-02619d73f652",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vahoza1g",
+      "id": "1",
+      "name": "cover-lime-plane",
+      "bbox": [
+        1290,
+        0,
+        520,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "#B7F35A",
+      "lineColor": "#B7F35A",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ovahoza1",
+      "id": "2",
+      "name": "cover-coral-plane",
+      "bbox": [
+        1660,
+        0,
+        230,
+        1080
+      ],
+      "geometry": "rect",
+      "fillColor": "#FF6558",
+      "lineColor": "#FF6558",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dg7adsji",
+      "id": "3",
+      "name": "cover-blue-bar",
+      "bbox": [
+        1040,
+        820,
+        840,
+        42
+      ],
+      "geometry": "rect",
+      "fillColor": "#1598FF",
+      "lineColor": "#1598FF",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6hcrmhk3",
+      "id": "4",
+      "name": "cover-kicker",
+      "bbox": [
+        92,
+        86,
+        540,
+        42
+      ],
+      "geometry": "rect",
+      "text": "ບົດລາຍງານ",
+      "textPreview": "ບົດລາຍງານ",
+      "resolvedFontSize": 30,
+      "resolvedTextStyle": {
+        "fontSize": 30,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ບົດລາຍງານ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ບົດລາຍງານ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ບົດລາຍງານ",
+              "fontSize": 30,
+              "typeface": "Noto Sans Lao",
+              "color": "#B7F35A",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/z25kb6xk",
+      "id": "5",
+      "name": "cover-title-main",
+      "bbox": [
+        92,
+        178,
+        820,
+        132
+      ],
+      "geometry": "rect",
+      "text": "Grok AI",
+      "textPreview": "Grok AI",
+      "resolvedFontSize": 104,
+      "resolvedTextStyle": {
+        "fontSize": 104,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Grok AI"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Grok AI",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Grok AI",
+              "fontSize": 104,
+              "typeface": "Noto Sans Lao",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/onyd0z61",
+      "id": "6",
+      "name": "cover-title-lao",
+      "bbox": [
+        92,
+        325,
+        1020,
+        210
+      ],
+      "geometry": "rect",
+      "text": "ການນໍາໃຊ້ໃນການຄົ້ນຫາຂ່າວ\nແລະ ຕິດຕາມກະແສແບບ Real-Time",
+      "textPreview": "ການນໍາໃຊ້ໃນການຄົ້ນຫາຂ່າວ | ແລະ ຕິດຕາມກະແສແບບ Real-Time",
+      "resolvedFontSize": 54,
+      "resolvedTextStyle": {
+        "fontSize": 54,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ການນໍາໃຊ້ໃນການຄົ້ນຫາຂ່າວ"
+          },
+          {
+            "index": 2,
+            "text": "ແລະ ຕິດຕາມກະແສແບບ Real-Time"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ການນໍາໃຊ້ໃນການຄົ້ນຫາຂ່າວ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ການນໍາໃຊ້ໃນການຄົ້ນຫາຂ່າວ",
+              "fontSize": 54,
+              "typeface": "Noto Sans Lao",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "ແລະ ຕິດຕາມກະແສແບບ Real-Time",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ແລະ ຕິດຕາມກະແສແບບ Real-Time",
+              "fontSize": 54,
+              "typeface": "Noto Sans Lao",
+              "color": "#FFFFFF",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8v6psfi",
+      "id": "7",
+      "name": "cover-real-time",
+      "bbox": [
+        1228,
+        300,
+        560,
+        360
+      ],
+      "geometry": "rect",
+      "text": "REAL\nTIME",
+      "textPreview": "REAL | TIME",
+      "resolvedFontSize": 100,
+      "resolvedTextStyle": {
+        "fontSize": 100,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "center"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "REAL"
+          },
+          {
+            "index": 2,
+            "text": "TIME"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "REAL",
+          "runs": [
+            {
+              "index": 1,
+              "text": "REAL",
+              "fontSize": 100,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "TIME",
+          "runs": [
+            {
+              "index": 1,
+              "text": "TIME",
+              "fontSize": 100,
+              "typeface": "Noto Sans Lao",
+              "color": "#111214",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6dcbulwv",
+      "id": "8",
+      "name": "cover-authors",
+      "bbox": [
+        92,
+        890,
+        1180,
+        92
+      ],
+      "geometry": "rect",
+      "text": "ຄະນະວິທະຍາສາດທໍາມະຊາດ · ພາກວິຊາວິທະຍາສາດຄອມພິວເຕີ້\nຜູ້ຈັດທໍາ: ທ້າວ ສຸກສະຫວັນ ວົງແສງຈັນ · ສນ ສຸດສະໜຸດ ບຸດຄໍາມ່ວນ",
+      "textPreview": "ຄະນະວິທະຍາສາດທໍາມະຊາດ · ພາກວິຊາວິທະຍາສາດຄອມພິວເຕີ້ | ຜູ້ຈັດທໍາ: ທ້າວ ສຸກສະຫວັນ ວົງແສງຈັນ · ສນ ສຸດສະໜຸດ ບຸດຄໍາມ່ວນ",
+      "resolvedFontSize": 25,
+      "resolvedTextStyle": {
+        "fontSize": 25,
+        "typeface": "Noto Sans Lao",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ຄະນະວິທະຍາສາດທໍາມະຊາດ · ພາກວິຊາວິທະຍາສາດຄອມພິວເຕີ້"
+          },
+          {
+            "index": 2,
+            "text": "ຜູ້ຈັດທໍາ: ທ້າວ ສຸກສະຫວັນ ວົງແສງຈັນ · ສນ ສຸດສະໜຸດ ບຸດຄໍາມ່ວນ"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ຄະນະວິທະຍາສາດທໍາມະຊາດ · ພາກວິຊາວິທະຍາສາດຄອມພິວເຕີ້",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຄະນະວິທະຍາສາດທໍາມະຊາດ · ພາກວິຊາວິທະຍາສາດຄອມພິວເຕີ້",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#D8E2E0"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "text": "ຜູ້ຈັດທໍາ: ທ້າວ ສຸກສະຫວັນ ວົງແສງຈັນ · ສນ ສຸດສະໜຸດ ບຸດຄໍາມ່ວນ",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ຜູ້ຈັດທໍາ: ທ້າວ ສຸກສະຫວັນ ວົງແສງຈັນ · ສນ ສຸດສະໜຸດ ບຸດຄໍາມ່ວນ",
+              "fontSize": 25,
+              "typeface": "Noto Sans Lao",
+              "color": "#D8E2E0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vy90je9c",
+      "id": "9",
+      "name": "slide-no-1",
+      "bbox": [
+        1785,
+        998,
+        70,
+        40
+      ],
+      "geometry": "rect",
+      "text": "01",
+      "textPreview": "01",
+      "resolvedFontSize": 24,
+      "resolvedTextStyle": {
+        "fontSize": 24,
+        "typeface": "Noto Sans Lao",
+        "bold": true,
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "01"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "01",
+          "runs": [
+            {
+              "index": 1,
+              "text": "01",
+              "fontSize": 24,
+              "typeface": "Noto Sans Lao",
+              "color": "#6E747C",
+              "bold": true
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "composeRuns": []
+}
